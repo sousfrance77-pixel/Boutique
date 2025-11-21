@@ -1,0 +1,1 @@
+<?php echo 'dashboard.php - Admin panel'; ?>

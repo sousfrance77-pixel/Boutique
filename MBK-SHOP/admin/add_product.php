@@ -1,0 +1,1 @@
+<?php echo 'add_product.php - Admin panel'; ?>
